@@ -2,8 +2,14 @@
 {% block title%}Tarefa | EsToDoList{% endblock%}
 {% block content %}
     <main class="max-w-xl mx-auto px-4 py-8">
-        <form action="/adicionar" method="post" class="bg-white rounded-xl shadow p-6 space-y-4">
-            <h2 class="text-xl font-bold">Nova tarefa</h2>
+        <form method="post" class="bg-white rounded-xl shadow p-6 space-y-4">
+            <h2 class="text-xl font-bold">
+                {% if "editar" in request .path %}
+                    Editar tarefa
+                {% else %}
+                    Nova Tarefa
+                {% endif %}
+            </h2>
             {% if erros %}
                 <ul class="bg-red-100 text-red-700 rounded-lg px-4 py-3 space-y-1">
                     {% for erro in erros %}
@@ -26,7 +32,7 @@
                 <label for="categoria" class="block font-medium">Categoria</label>
                 <select id="categoria" name="categoria" required
                     class="w-full border rounded-lg p-3 bg-white">
-                        {% for c in categorias %}
+                        {% for c in categoria %}
                         <option value="{{ c }}"
                             {% if dados.get('categoria') == c %}selected{% endif %}>
                             {{ c }}

@@ -70,12 +70,16 @@
 
         {% endif %}
 
-        {# editar #}
+        <a href="/editar/{{ tarefa.idtarefa }}"
+          class="flex-1 sm:flex-none px-4 py-3 rounded-lg text-center
+          bg-amber-100 text-amber-800">
+          Editar
+        </a>
 
-        <a href="/excuir/{{ tarefa.idtarefa }}"
+        <a href="/excluir/{{ tarefa.idtarefa }}"
         class="flex-1 sm:flex-none px-4 py-3 rounded-lg text-center 
         bg-red-100 text-red-700">
-        Excuir
+        Excluir
         </a>
 
 
