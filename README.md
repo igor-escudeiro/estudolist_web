@@ -182,7 +182,7 @@ Tabela `tarefa`:
 
 * \[ ] Publicar o sistema na internet (deploy)
 * \[ ] Mover os segredos do código para variáveis de ambiente
-* \[ ] \[Uma ideia sua: filtrar por categoria, ordenar por prazo, buscar por nome...]
+* \[ ] Minha ultima ideia: buscar por nome
 
 ## Autor
 
