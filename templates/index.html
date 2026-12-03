@@ -61,6 +61,20 @@
                                 Concluir
                             </button>
                         </form>
+
+                    {% endif %}
+
+                  <!-- BOTÃO REABRIR -->
+                  <div class="flex gap-2">
+                    {% if tarefa.status != "Pendente" %}
+                        <form action="/reabrir_tarefa/{{ tarefa.idtarefa }}" method="post"
+                            class="flex-1 sm:flex-none">
+                            <button type="submit"
+                                class="w-full px-4 py-3 rounded-lg bg-indigo-100">
+                                Reabrir tarefa
+                            </button>
+                        </form>
+
                     {% endif %}
 
                     <!-- BOTÃO EDITAR -->
