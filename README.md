@@ -31,8 +31,7 @@ O projeto EsToDolist web tem o a finalidade de ajudar estudantes com a organiza�
 * \[x] Editar tarefa
 * \[x] Excluir tarefa, com tela de confirmação
 * \[x] Reabrir tarefa concluída (desafio da Aula 19)
-* \[ ] Publicar o sistema na internet (deploy), previsto para a próxima aula
-* \[ ] \[Outra funcionalidade que você criou, se houver]
+* \[x] Publicar o sistema na internet (deploy), previsto para a próxima aula
 
 ## Telas
 
@@ -180,9 +179,9 @@ Tabela `tarefa`:
 
 ## Próximos passos
 
-* \[ ] Publicar o sistema na internet (deploy)
-* \[ ] Mover os segredos do código para variáveis de ambiente
-* \[ ] Minha ultima ideia: buscar por nome
+* \[x] Publicar o sistema na internet (deploy)
+* \[x] Mover os segredos do código para variáveis de ambiente
+* \[x] Minha ultima ideia: buscar por nome
 
 ## Autor
 
