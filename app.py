@@ -1,4 +1,6 @@
-
+import os
+from datetime import date
+from dotenv import load_dotenv
 from flask import Flask, render_template, request, session, redirect, flash
 from database import (
     consultar_tarefas,
@@ -9,18 +11,23 @@ from database import (
     apagar_tarefa,
     alterar_tarefa
 )
-from datetime import date
-
 # --------------------------------------------------------------------------------------------------------------------------------
 # CONFIGURAÇÕES INICIAIS
 # --------------------------------------------------------------------------------------------------------------------------------
+load_dotenv()
 
-app = Flask(__name__)
-app.secret_key = "igor"
+app = Flask(__name__, static_folder="public", static_url_path="")
 
-# Dados de acesso do ADMIN
-ADMIN_EMAIL = "igor.escudeiro@gmail.com"
-ADMIN_SENHA = "123456"
+app.secret_key = os.environ["SECRET_KEY"]
+ADMIN_EMAIL = os.environ["ADMIN_EMAIL"]
+ADMIN_SENHA = os.environ["ADMIN_SENHA"]
+
+app.config.update(
+    SESSION_COOKIE_HTTPONLY=True,
+    SESSION_COOKIE_SAMESITE="Lax",
+    SESSION_COOKIE_SECURE=os.environ.get("SESSION_COOKIE_SECURE") == "1",
+)
+
 
 # Constantes
 CATEGORIA = ["Escola", "Trabalho", "Projeto", "Pessoal", "Saúde", "Outros"]
